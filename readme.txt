@@ -27,3 +27,4 @@ docker ps
 
 docker compose up -d --build
 docker compose ps
+sudo lsof -i :5000

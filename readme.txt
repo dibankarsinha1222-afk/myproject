@@ -19,3 +19,11 @@ EXPOSE 5000
 
 # Start the application
 CMD ["python", "app.py"]
+
+docker build -t mywebapp:v1 .
+
+docker run -d -p 5000:5000 --name mycontainer mywebapp:v1
+docker ps
+
+docker compose up -d --build
+docker compose ps
